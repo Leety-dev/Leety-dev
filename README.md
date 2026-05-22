@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hi there, I'm Leety. Nice to meet you! 👋
+
 
 <!--
 **Leety-dev/Leety-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
