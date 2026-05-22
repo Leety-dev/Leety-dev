@@ -1,6 +1,8 @@
 ## Hi there, I'm Leety. Nice to meet you! 👋
 
+### Backend Developer|MES System Business Designer
 
++ I'm working in Inventec. It is a server manufacturer which is famous all over the world.
 <!--
 **Leety-dev/Leety-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
